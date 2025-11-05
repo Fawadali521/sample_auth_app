@@ -1,12 +1,10 @@
 import 'dart:async';
 
 import 'package:bloc_concurrency/bloc_concurrency.dart' as bloc_concurrency;
-import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:lingoacademy/firebase_options.dart';
 import 'package:lingoacademy/injection.dart';
 import 'package:lingoacademy/src/common/themes.dart';
 import 'package:lingoacademy/src/presentation/bloc/authenticator_watcher/authenticator_watcher_bloc.dart';
@@ -24,8 +22,8 @@ void main() {
       () async {
         // debugPaintSizeEnabled = true;
         WidgetsFlutterBinding.ensureInitialized();
-        await Firebase.initializeApp(
-            options: DefaultFirebaseOptions.currentPlatform);
+        // await Firebase.initializeApp(
+        //     options: DefaultFirebaseOptions.currentPlatform);
         Bloc.transformer = bloc_concurrency.sequential();
         Bloc.observer = const AppBlocObserver();
         setupLocator();
