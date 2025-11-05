@@ -1,0 +1,2 @@
+D:/metasense/lingoacademy/android/app/.cxx/RelWithDebInfo/38153x20/x86/CMakeFiles/edit_cache.dir
+D:/metasense/lingoacademy/android/app/.cxx/RelWithDebInfo/38153x20/x86/CMakeFiles/rebuild_cache.dir

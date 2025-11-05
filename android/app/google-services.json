@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "443665451671",
+    "project_id": "lingo-176bb",
+    "storage_bucket": "lingo-176bb.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443665451671:android:b0e950744bfcef85e577d2",
+        "android_client_info": {
+          "package_name": "com.metasense.app.lingoacademy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "443665451671-9tfpjvjlupm1s8abe3u35p4smsqmjmkn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBpY3Zxh-hHcFGhCqReIZcuDCuaOTKST0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "443665451671-9tfpjvjlupm1s8abe3u35p4smsqmjmkn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "443665451671-tnk9dmcak0o1a1r8eql4g99f3dki4lqb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.metasense.lingo"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443665451671:android:f12d6f13fa3f1affe577d2",
+        "android_client_info": {
+          "package_name": "com.metasense.lingo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "443665451671-ads1uqirdju3ti9j0foifpv5a7dvf83f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.metasense.lingo",
+            "certificate_hash": "7af55056efe7ecc312a824b40d13922d3f24cb9d"
+          }
+        },
+        {
+          "client_id": "443665451671-iv8eaogviserq233tuukp4984trp3c9n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.metasense.lingo",
+            "certificate_hash": "ec3aed3823e1e780b16d1e29a5cfe4e199719844"
+          }
+        },
+        {
+          "client_id": "443665451671-9tfpjvjlupm1s8abe3u35p4smsqmjmkn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBpY3Zxh-hHcFGhCqReIZcuDCuaOTKST0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "443665451671-9tfpjvjlupm1s8abe3u35p4smsqmjmkn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "443665451671-tnk9dmcak0o1a1r8eql4g99f3dki4lqb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.metasense.lingo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

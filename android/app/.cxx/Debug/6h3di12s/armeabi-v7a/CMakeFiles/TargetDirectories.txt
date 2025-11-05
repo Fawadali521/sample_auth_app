@@ -1,0 +1,2 @@
+D:/MetaSense/lingoacademy/android/app/.cxx/Debug/6h3di12s/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/MetaSense/lingoacademy/android/app/.cxx/Debug/6h3di12s/armeabi-v7a/CMakeFiles/rebuild_cache.dir
